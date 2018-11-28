@@ -1808,11 +1808,11 @@ fail
 
 > request
 ```
-categoryId
-keyword
-pageNum(default=1)
-pageSize(default=10)
-orderBy(default="")：排序参数：例如price_desc，price_asc
+Integer categoryId
+String keyword
+Integer pageNum(default=1)
+Integer pageSize(default=10)
+String orderBy(default="")：排序参数：例如price_desc，price_asc
 ```
 > response
 success
@@ -1879,8 +1879,9 @@ fail
 
 > request
 ```
-productId
-response
+Integer productId
+
+> response
 ```
 success
 ```
@@ -1906,7 +1907,11 @@ fail
 ```
 {
     "status": 1,
-    "msg": "该商品已下架或删除"
+    "msg": "参数错误"
+}
+{
+    "status": 4,
+    "msg": "该商品已下架"
 }
 ```
 
