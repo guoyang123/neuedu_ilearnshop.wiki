@@ -1110,6 +1110,10 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+{
+    "status": 1,
+    "msg": "还没有选中任何商品哦~"
+}
 ```
 #### 2.购物车添加商品
 
@@ -1123,8 +1127,8 @@ http://localhost:8080/cart/add.do?productId=1&count=10
 
 >request
 ```
-productId,
-count
+Integer productId,
+Integer count
 ```
 >response
 
@@ -1176,6 +1180,14 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+{
+    "status": 2,
+    "msg": "更新数据失败"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
+}
 ```
 #### 3.更新购物车某个产品数量
 
@@ -1185,8 +1197,8 @@ http://localhost:8080/cart/update.do?productId=1&count=2
 
 >request
 ```
-productId,
-count
+Integer productId,
+Integer count
 ```
 >response
 
@@ -1240,6 +1252,14 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+{
+    "status": 2,
+    "msg": "更新数据失败"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
+}
 ```
 #### 4.移除购物车某个产品
 
@@ -1249,7 +1269,7 @@ http://localhost:8080/cart/delete_product.do?productIds=1,3
 
 >request
 ```
-productIds
+String productIds
 ```
 >response
 
@@ -1285,6 +1305,14 @@ fail
 {
     "status": 10,
     "msg": "用户未登录,请登录"
+}
+{
+    "status": 3,
+    "msg": "商品不存在"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
 }
 ```
 #### 5.购物车选中某个商品
@@ -1295,7 +1323,7 @@ http://localhost:8080/cart/select.do?productId=1
 
 >request
 ```
-productId
+Integer productId
 ```
 >response
 
@@ -1331,6 +1359,14 @@ fail
 {
     "status": 10,
     "msg": "用户未登录,请登录"
+}
+{
+    "status": 3,
+    "msg": "商品不存在"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
 }
 ```
 #### 6.购物车取消选中某个商品
@@ -1343,7 +1379,7 @@ http://localhost:8080/cart/un_select.do?productId=2
 
 >request
 ```
-productId
+Integer productId
 ```
 >response
 
@@ -1379,6 +1415,14 @@ fail
 {
     "status": 10,
     "msg": "用户未登录,请登录"
+}
+{
+    "status": 3,
+    "msg": "商品不存在"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
 }
 ```
 #### 7.查询在购物车里的产品数量
@@ -1455,6 +1499,10 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+{
+    "status": 3,
+    "msg": "商品不存在"
+}
 ```
 #### 9.购物车取消全选
 
@@ -1501,6 +1549,10 @@ fail
 {
     "status": 10,
     "msg": "用户未登录,请登录"
+}
+{
+    "status": 3,
+    "msg": "商品不存在"
 }
 ```
 
