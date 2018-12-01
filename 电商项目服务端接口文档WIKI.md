@@ -136,6 +136,18 @@ fail
     "status": 1,
     "msg": "创建订单失败"
 }
+{
+    "status": 9,
+    "msg": "参数不能为空"
+}
+{
+    "status": 4,
+    "msg": "该商品已下架"
+}
+{
+    "status": 3,
+    "msg": "商品库存不足"
+}
 ```
 #### 2.获取订单的商品信息
 
@@ -185,8 +197,8 @@ http://localhost:8080/order/list.do?pageSize=3
 
 >request
 ```
-pageSize(default=10)
-pageNum(default=1)
+Integer pageSize(default=10)
+Integer pageNum(default=1)
 ```
 >response
 
@@ -321,7 +333,10 @@ fail
   "status": 10,
   "msg": "用户未登录,请登录"
 }
-
+{
+  "status": 5,
+  "msg": "未查询到订单信息"
+}
 ```
 或
 ```
@@ -340,7 +355,7 @@ http://localhost:8080/order/detail.do?orderNo=1480515829406
 
 >request
 ```
-orderNo
+Long orderNo
 ```
 >response
 
@@ -402,8 +417,8 @@ success
 fail
 ```
 {
-  "status": 1,
-  "msg": "没有找到订单"
+  "status": 5,
+  "msg": "未查询到订单信息"
 }
 ```
 #### 5.取消订单
@@ -414,7 +429,7 @@ http://localhost:8080/order/cancel.do?orderNo=1480515829406
 
 >request
 ```
-orderNo
+Long orderNo
 ```
 >response
 
@@ -422,6 +437,7 @@ success
 ```
 {
   "status": 0
+  "msg": "订单取消成功"
 }
 ```
 fail
@@ -429,6 +445,18 @@ fail
 {
   "status": 1,
   "msg": "该用户没有此订单"
+}
+{
+  "status": 9,
+  "msg": "参数不能为空"
+}
+{
+  "status": 5,
+  "msg": "未查询到订单信息"
+}
+{
+  "status": 6,
+  "msg": "订单不可取消"
 }
 ```
 或
