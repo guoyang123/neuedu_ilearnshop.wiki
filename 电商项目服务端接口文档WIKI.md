@@ -1960,6 +1960,9 @@ fail
 > request
 ```
 Integer productId
+Integer is_new //1为最新，0为否
+Integer is_hot //1为最热，0为否
+Integer is_banner //1为banner，0为否
 
 > response
 ```
@@ -1968,6 +1971,9 @@ success
 {
   "status": 0,
   "data": {
+    "is_new": 1,
+    "is_hot": 0,
+    "is_banner": 0,
     "id": 2,
     "categoryId": 2,
     "name": "oppo R8",
@@ -1982,6 +1988,46 @@ success
     "updateTime": "2016-11-20 14:21:53"
   }
 }
+or
+{
+  "status": 0,
+  "data":[
+          {
+           "is_new": 0,
+           "is_hot": 0,
+           "is_banner": 1,
+           "id": 10004,
+           "categoryId": 4,
+           "name": "方法是",
+           "subtitle": "4",
+           "mainImage": "4",
+           "price": 4,
+           "stock": 0,
+           "status": 1,
+           "createTime": "2018-11-28 00:50:27",
+           "updateTime": "2018-11-28 00:50:31",
+           "subImages": "4",
+           "detail": "4"
+          },
+          {
+           "is_new": 0,
+           "is_hot": 0,
+           "is_banner": 1,
+           "id": 10005,
+           "categoryId": 5,
+           "name": "版本",
+           "subtitle": "5",
+           "mainImage": "5",
+           "price": 5,
+           "stock": 3,
+           "status": 1,
+           "createTime": "2018-11-28 00:50:47",
+           "updateTime": "2018-11-28 00:50:50",
+           "subImages": "5",
+           "detail": "5"
+          }
+         ]
+        }
 ```
 fail
 ```
