@@ -1910,13 +1910,22 @@ success
         "pages": 1,
         "list": [
             {
+                "imageHost": "http://piwbqm1dn.bkt.clouddn.com/",
+                "is_new": null,
+                "is_hot": null,
+                "is_banner": null,
                 "id": 1,
                 "categoryId": 3,
                 "name": "iphone7",
                 "subtitle": "双十一促销",
                 "mainImage": "mainimage.jpg",
                 "status":1,
-                "price": 7199.22
+                "price": 7199.22,
+                "stock": null,
+                "createTime": "2018-12-04 14:19:18",
+                "updateTime": "2018-12-04 14:19:18",
+                "subImages": null,
+                "detail": null
             },
             {
                 "id": 2,
@@ -1971,6 +1980,7 @@ success
 {
   "status": 0,
   "data": {
+    "imageHost": "http://piwbqm1dn.bkt.clouddn.com/",
     "is_new": 1,
     "is_hot": 0,
     "is_banner": 0,
@@ -1993,6 +2003,7 @@ or
   "status": 0,
   "data":[
           {
+           "imageHost": "http://piwbqm1dn.bkt.clouddn.com/",
            "is_new": 0,
            "is_hot": 0,
            "is_banner": 1,
