@@ -10,7 +10,7 @@ http://localhost:8080/order/pay.do?orderNo=1485158676346
 
 > request
 ```
-orderNo
+Long orderNo
 ```
 > response
 
@@ -29,8 +29,20 @@ fail
 
 ```
 {
-    "status": 1,
+    "status": 301,
     "msg": "支付宝生成订单失败"
+}
+{
+    "status": 9,
+    "msg": "参数不能为空"
+}
+{
+    "status": 7,
+    "msg": "要支付的订单不存在"
+}
+{
+    "status": 8,
+    "msg": "要支付的订单不存在"
 }
 
 ```
