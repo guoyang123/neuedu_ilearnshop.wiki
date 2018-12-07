@@ -2072,11 +2072,11 @@ fail
 > request
 ```
 Integer sid（默认为0）
+
+```
 > response
 ```
 success
-
-```
 {
     "status": 0,
     "data": [
@@ -2106,6 +2106,7 @@ fail
 {
     无
 }
+```
 
 ## 后台_品类接口
 #### 1.获取品类子节点(平级)
