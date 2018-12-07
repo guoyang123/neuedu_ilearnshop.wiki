@@ -2064,6 +2064,48 @@ fail
 }
 ```
 
+#### 3.获取产品分类
+
+**/product/topcategory.do**
+
+
+> request
+```
+Integer sid（默认为0）
+> response
+```
+success
+
+```
+{
+    "status": 0,
+    "data": [
+        {
+            "id": 1,
+            "parentId": 0,
+            "name": "手机",
+            "status": true,
+            "sortOrder": 3,
+            "createTime": 1479622913000,
+            "updateTime": 1479622913000
+        },
+        {
+            "id": 10,
+            "parentId": 0,
+            "name": "笔记本",
+            "status": true,
+            "sortOrder": 5,
+            "createTime": 1480059936000,
+            "updateTime": 1480491941000
+        }
+    ]
+}
+```
+fail
+```
+{
+    无
+}
 
 ## 后台_品类接口
 #### 1.获取品类子节点(平级)
