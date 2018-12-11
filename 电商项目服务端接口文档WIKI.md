@@ -2108,6 +2108,26 @@ fail
 }
 ```
 
+#### 4.日志调用空接口
+
+**/product/logempty.do**
+
+
+> response
+```
+success
+{
+    "status": 0,
+    "data": "调用成功！"
+}
+```
+fail
+```
+{
+    无
+}
+```
+
 ## 后台_品类接口
 #### 1.获取品类子节点(平级)
 **/manage/category/get_category.do**
