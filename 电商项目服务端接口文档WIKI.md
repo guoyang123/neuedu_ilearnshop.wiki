@@ -6,7 +6,7 @@
 #### 1.支付
 /order/pay.do
 
-http://localhost:8080/order/pay.do?orderNo=1485158676346
+http://www.imbession.top/portal/order/pay.do?orderNo=1485158676346
 
 > request
 ```
